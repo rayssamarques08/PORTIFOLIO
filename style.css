@@ -8,7 +8,7 @@
 
 }
 body{
- background-color: #eaefff;
+ background-color: #dbdbdb;
 }
 
 header {
@@ -173,5 +173,62 @@ main{
     padding: 40px;
 }
 #contatos{
-    flex-direction: ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 56px;
+    padding-left: 0;
+}
+
+label, input{
+    display: block;
+    padding: 4px;
+    
+}
+input{
+    border-radius: 8px; /*borda redonda*/
+    border: 1px solid #E8ECF4; /*cor e espessura borda*/
+    background: var(--bg-white, #FFF); /*cor fundo input*/
+    width: 400px;
+    height: 40px;
+    margin-bottom: 24px;
+    
+}
+#mensagem{
+/*seletor pot id*/
+/*estamos chamando apenas o input*/
+height: 160px;
+}
+fieldset{
+    border: none;
+    display: flex;
+    flex-direction: column;
+    
+}
+footer p{
+    text-align: center;
+}
+footer div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    width: auto;
+    padding: 8px 24px;
+    align-self: flex-end;
+}
+footer div img{
+    width: 48px;
+    margin: 12px;
+}
+/* HOVER - estilizações para quando o mouse passar sobre o elemento*/
+/*PSEUDO-CLASSE é um rescurso do CSS que permite estilizar um elemento HTML com base em um estado especifico ou em fatores externos, sem precisar alterar o código HTML*/
+
+hearder:hover{
+background-color:#DCB4FF ;
+}
+.btn-project:hover{
+    box-shadow: 2px 2px 2px 2px #828282;
 }
